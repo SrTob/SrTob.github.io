@@ -18,4 +18,8 @@ npm run build   # gera dist/
 
 ## Publicação
 
-Cada push na `main` publica no GitHub Pages pelo workflow `.github/workflows/publicar.yml`.
+Hoje o GitHub Pages serve o branch `gh-pages`, que guarda o conteúdo de `dist/`. O workflow `.github/workflows/publicar.yml` (publicação automática a cada push na `main`) está bloqueado enquanto o Actions da conta não for liberado pelo GitHub.
+
+Para publicar manualmente: `npm run build`, criar `dist/.nojekyll` e enviar o conteúdo de `dist/` para o branch `gh-pages`.
+
+Quando o Actions voltar a funcionar: em Settings › Pages, trocar a origem para "GitHub Actions".
