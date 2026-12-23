@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Miguel Tobias · Criação de sites para negócios</title>
+    <meta name="description" content="Sites rápidos, bonitos e fáceis de usar para pequenos negócios: lojas, catálogos, orçamentos pelo WhatsApp e painéis de gestão." />
+    <meta name="theme-color" content="#0d0b14" />
+    <meta property="og:title" content="Miguel Tobias · Criação de sites para negócios" />
+    <meta property="og:description" content="Gostou de um site que eu fiz? Vamos conversar sobre o seu." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/estilos/base.css" />
+  </head>
+  <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="topo">
+      <div class="container topo__linha">
+        <a class="marca" href="#inicio" aria-label="Miguel Tobias, início">
+          <span class="marca__sigla" aria-hidden="true">MT</span>
+          <span>Miguel Tobias</span>
+        </a>
+        <nav aria-label="Seções">
+          <ul class="menu">
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section id="inicio" class="hero">
+        <div class="container">
+          <p class="selo">Desenvolvedor · ADS na PUC Minas</p>
+          <h1>Sites que trazem cliente para o seu negócio.</h1>
+          <p class="hero__texto">
+            Olá, sou o <strong>Miguel Tobias</strong>. Crio sites rápidos, bonitos e fáceis de usar no celular,
+            com catálogo, carrinho, orçamento pelo WhatsApp e painel para você cuidar de tudo.
+          </p>
+          <div class="acoes">
+            <a class="botao botao--primario" data-whatsapp href="#contato">Pedir um orçamento</a>
+            <a class="botao" href="#portfolio">Ver trabalhos</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="servicos" class="secao">
+        <div class="container">
+          <h2>O que eu faço</h2>
+          <ul class="cartoes">
+            <li class="cartao">
+              <h3>Site para o seu negócio</h3>
+              <p>Página de apresentação com seus serviços, fotos, horário e localização, pronta para aparecer no Google.</p>
+            </li>
+            <li class="cartao">
+              <h3>Loja e catálogo</h3>
+              <p>Produtos com preços e opções, carrinho e pedido ou orçamento enviado direto para o seu WhatsApp.</p>
+            </li>
+            <li class="cartao">
+              <h3>Painel de gestão</h3>
+              <p>Área para você e sua equipe acompanharem pedidos, clientes e conteúdo do site sem depender de ninguém.</p>
+            </li>
+            <li class="cartao">
+              <h3>Ajustes e manutenção</h3>
+              <p>Melhorias, novas páginas e suporte depois que o site estiver no ar.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="portfolio" class="secao secao--alt">
+        <div class="container">
+          <h2>Trabalhos</h2>
+          <div class="projetos" data-projetos></div>
+        </div>
+      </section>
+
+      <section id="contato" class="secao">
+        <div class="container contato">
+          <div>
+            <h2>Vamos conversar?</h2>
+            <p>Conte o que o seu negócio precisa. Respondo com uma proposta e um prazo, sem compromisso.</p>
+          </div>
+          <ul class="contatos" data-contatos></ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <div class="container">
+        <p>© <span data-ano></span> Miguel Tobias</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
